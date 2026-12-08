@@ -1,7 +1,5 @@
-﻿Console.InputEncoding = System.Text.Encoding.UTF8;
-Console.OutputEncoding = System.Text.Encoding.UTF8;
-
-Console.Write("Söz daxil edin: ");
+﻿
+Console.Write("Soz daxil edin: ");
 string s = Console.ReadLine()!;
 
 char netice = ' ';
@@ -27,6 +25,6 @@ for (int i = 0; i < s.Length; i++)
 if (tapildi)
     Console.WriteLine($"'{netice}'");
 else
-    Console.WriteLine("Təkrarlanmayan simvol yoxdur.");
+    Console.WriteLine("Tekrarlanmayan simvol yoxdur.");
 
 Console.ReadLine();
