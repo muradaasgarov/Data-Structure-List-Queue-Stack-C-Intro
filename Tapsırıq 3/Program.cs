@@ -1,5 +1,4 @@
-﻿
-Console.Write("Soz daxil edin: ");
+﻿Console.Write("Soz daxil edin: ");
 string s = Console.ReadLine()!;
 
 char netice = ' ';
